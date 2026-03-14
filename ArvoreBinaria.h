@@ -1,6 +1,7 @@
-//Vitória Luz
+// Vitória Luz
 
-struct NO{
+struct NO
+{
 	int info;
 	struct NO *esq;
 	struct NO *dir;
@@ -8,14 +9,14 @@ struct NO{
 
 typedef struct NO *ArvBin;
 
-ArvBin* cria_ArvBin();
+ArvBin *cria_ArvBin();
 void libera_ArvBin(ArvBin *raiz);
-int insere_ArvBin(ArvBin* raiz, int valor);
+int insere_ArvBin(ArvBin *raiz, int valor);
 int insere_EmLargura(ArvBin *raiz, int valor);
 void desenheArvore(ArvBin *raiz, char TipoArv);
 void desenheSubarvore(ArvBin *raizAbsoluta, ArvBin *raiz, int espacos, char separator[], char TipoArv);
-struct NO* searchFatherEmLargura(ArvBin *raiz, int el);
-struct NO* searchFather (ArvBin *raiz, int el);
+struct NO *searchFatherEmLargura(ArvBin *raiz, int el);
+struct NO *searchFather(ArvBin *raiz, int el);
 int remove_ArvBin(ArvBin *raiz, int valor);
 int estaVazia_ArvBin(ArvBin *raiz);
 int altura_ArvBin(ArvBin *raiz);
@@ -30,4 +31,5 @@ void posOrdem_ArvBin(ArvBin *raiz);
 void visitaEmLargura(ArvBin *raiz);
 int totalNO_ArvBin_Iter(ArvBin *raiz);
 int altura_ArvBin_Iter(ArvBin *raiz);
-
+int consultaIntervalarArvBinIter(ArvBin *raiz, int valorBuscado, int *infoAchada, int *valorAnt, int *valorPost);
+int consultaIntervalarArvBinRec(ArvBin *raiz, int valorBuscado, int *infoAchada, int *valorAnt, int *valorPost);
